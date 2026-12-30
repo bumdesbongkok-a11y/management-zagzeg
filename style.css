@@ -1,0 +1,279 @@
+
+/* IDENTITAS ZAGZEG */
+:root {
+    --biru: #0875DB;
+    --biru-gelap: #0755A0;
+    --oranye: #F28A00;
+    --putih: #FFFFFF;
+    --abu: #F3F5F8;
+    --teks: #263445;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--abu);
+    color: var(--teks);
+}
+
+.header {
+    background: var(--biru);
+    color: var(--putih);
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-area img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: white;
+}
+
+.logo-area h1 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo-area p {
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.tagline {
+    font-size: 13px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+nav {
+    background: var(--putih);
+    padding: 12px;
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    border-bottom: 3px solid var(--oranye);
+}
+
+nav button {
+    border: none;
+    background: var(--biru);
+    color: white;
+    padding: 11px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    white-space: nowrap;
+    font-weight: bold;
+}
+
+nav button:hover,
+nav button.aktif {
+    background: var(--oranye);
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.halaman {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.halaman h2 {
+    color: var(--biru);
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    .header {
+        align-items: flex-start;
+    }
+
+    .tagline {
+        width: 100%;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .halaman {
+        padding: 16px;
+    }
+}
+
+
+/* KARTU DASHBOARD */
+.ringkasan-dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.kartu-dashboard {
+    background: #FFFFFF;
+    border-left: 5px solid var(--biru);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.kartu-dashboard:nth-child(2),
+.kartu-dashboard:nth-child(5) {
+    border-left-color: var(--oranye);
+}
+
+.kartu-dashboard h3 {
+    font-size: 14px;
+    color: #657386;
+    margin-bottom: 12px;
+}
+
+.kartu-dashboard p {
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--biru-gelap);
+}
+
+@media (max-width: 700px) {
+    .ringkasan-dashboard {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .kartu-dashboard {
+        padding: 15px;
+    }
+
+    .kartu-dashboard p {
+        font-size: 19px;
+    }
+}
+
+
+/* FORM INPUT ORDER */
+#formOrder {
+    max-width: 600px;
+    margin: 25px auto 0;
+}
+
+.langkah-order {
+    background: #F8FAFD;
+    border: 1px solid #E1E8F0;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.langkah-order p {
+    color: var(--oranye);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.langkah-order h3 {
+    color: var(--biru-gelap);
+    margin-bottom: 20px;
+}
+
+.langkah-order label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.langkah-order input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #CCD5E0;
+    border-radius: 7px;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.langkah-order input:focus {
+    outline: 2px solid var(--biru);
+    border-color: var(--biru);
+}
+
+.langkah-order button {
+    background: var(--biru);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.langkah-order button:hover {
+    background: var(--oranye);
+}
+
+
+/* TABEL RIWAYAT ORDER */
+#tabelRiwayat {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 22px;
+    border: 1px solid #E1E8F0;
+    border-radius: 10px;
+    background: white;
+}
+
+.tabel-order {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.tabel-order thead {
+    background: var(--biru);
+    color: white;
+}
+
+.tabel-order th {
+    padding: 14px 12px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.tabel-order td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #E8EDF3;
+    white-space: nowrap;
+}
+
+.tabel-order tbody tr:nth-child(even) {
+    background: #F4F8FC;
+}
+
+.tabel-order tbody tr:hover {
+    background: #FFF4E5;
+}
+
+.tabel-order tbody tr:last-child td {
+    border-bottom: none;
+}

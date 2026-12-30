@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAGZEG MANAGEMENT</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app">
+        <header class="header">
+            <div class="logo-area">
+                <img src="assets/logo-zagzeg.png" alt="Logo ZAGZEG">
+                <div>
+                    <h1>ZAGZEG</h1>
+                    <p>MANAGEMENT</p>
+                </div>
+            </div>
+            <p class="tagline">Cepat, Dekat, Bersahabat</p>
+        </header>
+
+        <nav id="menuNavigasi">
+            <button data-halaman="dashboard">Dashboard</button>
+            <button data-halaman="inputOrder">Input Order</button>
+            <button data-halaman="riwayat">Riwayat Order</button>
+            <button data-halaman="kurir">Data Kurir</button>
+            <button data-halaman="setoran">Setoran BUMDes</button>
+            <button data-halaman="laporan">Laporan</button>
+        </nav>
+
+        <main id="kontenUtama">
+            
+<section id="dashboard" class="halaman">
+    <h2>Dashboard ZAGZEG</h2>
+    <p>Ringkasan operasional dan keuangan ZAGZEG.</p>
+
+    <div class="ringkasan-dashboard">
+
+        <div class="kartu-dashboard">
+            <h3>Total Order</h3>
+            <p id="totalOrder">0</p>
+        </div>
+
+        <div class="kartu-dashboard">
+            <h3>Total Omzet</h3>
+            <p id="totalOmzet">Rp0</p>
+        </div>
+
+        <div class="kartu-dashboard">
+            <h3>Bagian BUMDes</h3>
+            <p id="bagianBumdes">Rp0</p>
+        </div>
+
+        <div class="kartu-dashboard">
+            <h3>Bagian Kurir</h3>
+            <p id="bagianKurir">Rp0</p>
+        </div>
+
+        <div class="kartu-dashboard">
+            <h3>Sudah Disetor</h3>
+            <p id="sudahDisetor">Rp0</p>
+        </div>
+
+        <div class="kartu-dashboard">
+            <h3>Belum Disetor</h3>
+            <p id="belumDisetor">Rp0</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="inputOrder" class="halaman" style="display: none;">
+    <h2>Input Order ZAGZEG</h2>
+    <p>Catat pesanan pelanggan melalui formulir bertahap.</p>
+
+    <div id="formOrder">
+        <div class="langkah-order">
+            <p>Langkah 1 dari 7</p>
+            <h3>Nama Pelanggan</h3>
+
+            <label for="namaPelanggan">Nama pelanggan</label>
+            <input
+                type="text"
+                id="namaPelanggan"
+                placeholder="Masukkan nama pelanggan"
+            >
+
+            <button type="button" id="lanjutOrder">
+                Lanjut
+            </button>
+        </div>
+    </div>
+</section>
+
+
+<section id="riwayat" class="halaman" style="display: none;">
+    <h2>Riwayat Order ZAGZEG</h2>
+    <p>Daftar seluruh transaksi layanan ZAGZEG.</p>
+
+    <div id="tabelRiwayat">
+        <p>Belum ada data order.</p>
+    </div>
+</section>
+
+
+<section id="kurir" class="halaman" style="display: none;">
+    <h2>Data Kurir ZAGZEG</h2>
+    <p>Kelola daftar kurir yang bekerja sama dengan ZAGZEG.</p>
+	<button type="button" id="tambahKurir">+ Tambah Kurir</button>
+
+<div id="daftarKurir">
+    <p>Belum ada data kurir.</p>
+</div>
+</section>
+
+<section id="setoran" class="halaman" style="display: none;">
+    <h2>Setoran BUMDes</h2>
+    <p>Kelola setoran bagian BUMDes dari setiap transaksi ZAGZEG.</p>
+	<div id="daftarSetoran">
+    <p>Belum ada order yang perlu disetorkan.</p>
+</div>
+</section>
+
+<section id="laporan" class="halaman" style="display: none;">
+    <h2>Laporan ZAGZEG</h2>
+    <p>Rekapitulasi transaksi dan pembagian hasil usaha ZAGZEG.</p>
+	<div class="langkah-order">
+    <h3>Periode Laporan</h3>
+
+    <label for="periodeLaporan">Pilih periode</label>
+    <select id="periodeLaporan">
+        <option value="harian">Harian</option>
+        <option value="mingguan">Mingguan</option>
+        <option value="bulanan">Bulanan</option>
+        <option value="semua">Semua Transaksi</option>
+    </select>
+</div>
+
+<div id="isiLaporan">
+    <p>Laporan belum ditampilkan.</p>
+</div>
+</section>
+
+        </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
